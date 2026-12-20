@@ -1,0 +1,10 @@
+{
+  "/en/shop": {
+    "destination": "/en/products",
+    "statusCode": 301
+  },
+  "/magaza": {
+    "destination": "/urunler",
+    "statusCode": 301
+  }
+}
